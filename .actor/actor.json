@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "job-link-extractor",
   "title": "Job Link Extractor",
-  "description": "Crawl career pages and save every job posting link.",
+  "description": "Crawl career pages and save every job posting link, including full lists from applicant-tracking boards.",
   "version": "0.0",
   "meta": {
     "templateId": "ai-generated-actor",

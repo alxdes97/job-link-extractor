@@ -12,24 +12,24 @@
     "maxRequestsPerCrawl": {
       "title": "Max pages to open",
       "type": "integer",
-      "description": "How many pages the crawl may open, including the start pages and boards they link to.",
-      "default": 100,
-      "minimum": 1
+      "description": "How many pages the crawl may open, including the start pages and boards they link to. Use 0 for no limit.",
+      "default": 5000,
+      "minimum": 0
     },
     "maxDepth": {
       "title": "Link depth",
       "type": "integer",
       "description": "How many listing pages to follow past the start page. Job links are saved from each opened page. 0 opens only the start pages.",
-      "default": 2,
+      "default": 4,
       "minimum": 0,
-      "maximum": 5
+      "maximum": 10
     },
     "maxJobs": {
       "title": "Max job links",
       "type": "integer",
-      "description": "Stop saving after this many unique job links.",
-      "default": 1000,
-      "minimum": 1
+      "description": "Stop saving after this many unique job links. Use 0 for no limit.",
+      "default": 50000,
+      "minimum": 0
     },
     "jobUrlIncludes": {
       "title": "Extra URL text",

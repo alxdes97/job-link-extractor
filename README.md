@@ -2,7 +2,7 @@
 
 Apify Actor that opens career pages and saves the job posting links it finds.
 
-Each result has the job link, the link text, and the page where the link was found. The crawl follows career indexes, pagination, and applicant-tracking boards such as Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, BambooHR, Rippling, and ApplyToJob. It reads the HTML of each page, including JSON-LD `JobPosting` entries. Pages that draw the job list only in the browser will not show those links.
+Each result has the job link, the link text, and the page where the link was found. The crawl follows career indexes, pagination, and applicant-tracking boards. Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, BambooHR, Rippling, Recruitee, Personio, and Breezy boards are read from their public job APIs, so every posting on that board is saved even when the page itself is drawn in the browser. Other pages are read from their HTML, including links hidden in scripts and JSON-LD `JobPosting` entries.
 
 ## Run a test
 
