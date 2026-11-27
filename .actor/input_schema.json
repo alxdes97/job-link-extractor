@@ -1,0 +1,52 @@
+{
+  "title": "Job Link Extractor input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Career pages",
+      "type": "array",
+      "description": "Career pages, job boards, or company sites to open first.",
+      "editor": "requestListSources"
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max pages to open",
+      "type": "integer",
+      "description": "How many pages the crawl may open, including the start pages and boards they link to.",
+      "default": 100,
+      "minimum": 1
+    },
+    "maxDepth": {
+      "title": "Link depth",
+      "type": "integer",
+      "description": "How many listing pages to follow past the start page. Job links are saved from each opened page. 0 opens only the start pages.",
+      "default": 2,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "maxJobs": {
+      "title": "Max job links",
+      "type": "integer",
+      "description": "Stop saving after this many unique job links.",
+      "default": 1000,
+      "minimum": 1
+    },
+    "jobUrlIncludes": {
+      "title": "Extra URL text",
+      "type": "array",
+      "description": "Also treat a link as a job when its URL contains one of these snippets. One snippet per line.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "proxyConfiguration": {
+      "title": "Proxy",
+      "type": "object",
+      "description": "Leave Apify Proxy off unless a site blocks the crawl.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      }
+    }
+  },
+  "required": ["startUrls"]
+}

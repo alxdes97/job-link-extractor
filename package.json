@@ -1,0 +1,20 @@
+{
+  "name": "job-link-extractor",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Apify Actor that crawls career pages and extracts job links.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "apify": "^3.4.2",
+    "cheerio": "^1.1.2",
+    "crawlee": "^3.13.8"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "author": "alxdes97",
+  "license": "ISC"
+}
